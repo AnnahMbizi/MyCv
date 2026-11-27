@@ -1,0 +1,179 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background-color: #8b1e4b;
+    color: white;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ffd6e4;
+}
+
+/* Welcome section */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #f4dce5;
+}
+
+.hero h1 {
+    color: #8b1e4b;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8b1e4b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #641333;
+}
+
+/* Main sections */
+.section {
+    padding: 55px 10%;
+}
+
+.section h2 {
+    color: #8b1e4b;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.section p {
+    margin-bottom: 15px;
+}
+
+/* Skills */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.skill {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+    border-left: 4px solid #8b1e4b;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Education and experience cards */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #8b1e4b;
+    margin-bottom: 8px;
+}
+
+.card h4 {
+    margin-bottom: 12px;
+}
+
+.card ul {
+    padding-left: 25px;
+}
+
+/* Contact */
+.contact {
+    background-color: #f4dce5;
+}
+
+.contact a {
+    color: #8b1e4b;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: #8b1e4b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .section {
+        padding: 35px 6%;
+    }
+}
